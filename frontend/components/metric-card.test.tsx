@@ -1,0 +1,2 @@
+import { render, screen } from "@testing-library/react";import { describe, expect, it } from "vitest";import { MetricCard } from "./metric-card";
+describe("MetricCard",()=>{it("renders label, value and delta",()=>{render(<MetricCard label="Documents" value="42" delta="All ready"/>);expect(screen.getByText("Documents")).toBeInTheDocument();expect(screen.getByText("42")).toBeInTheDocument();expect(screen.getByText("All ready")).toBeInTheDocument();})});

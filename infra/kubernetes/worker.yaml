@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: document-worker
+  namespace: human-data
+spec:
+  replicas: 4
+  selector: {matchLabels: {app: document-worker}}
+  template:
+    metadata: {labels: {app: document-worker}}
+    spec:
+      containers:
+        - name: worker
+          image: ghcr.io/your-org/human-data-platform-api:latest
+          command: ["celery","-A","app.workers.celery_app:celery","worker","-Q","documents","--loglevel=INFO","--concurrency=2"]
+          envFrom: [{secretRef: {name: human-data-secrets}}]
+          resources:
+            requests: {cpu: "1", memory: 1Gi}
+            limits: {cpu: "4", memory: 4Gi}

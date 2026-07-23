@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+
+# Node
+node_modules/
+.next/
+coverage/
+playwright-report/
+
+# Environment
+.env
+.env.local
+
+# Generated/runtime
+storage/
+*.db
+*.log
+.DS_Store
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Generated files
+.next/
+dist/
+build/
+coverage/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Logs
+*.log
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating system files
+.DS_Store
+Thumbs.db

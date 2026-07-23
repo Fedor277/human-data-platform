@@ -1,0 +1,11 @@
+{
+  "name": "Customer support classification",
+  "version": 1,
+  "fields": [
+    {"name": "category", "type": "enum", "required": true, "options": ["billing", "technical_support", "account_access", "product_feedback", "cancellation", "other"]},
+    {"name": "sentiment", "type": "enum", "required": true, "options": ["positive", "neutral", "negative"]},
+    {"name": "contains_pii", "type": "boolean", "required": true},
+    {"name": "summary", "type": "text", "required": true},
+    {"name": "confidence", "type": "number", "required": true}
+  ]
+}

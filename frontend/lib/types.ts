@@ -1,0 +1,9 @@
+export type Role = "owner" | "admin" | "manager" | "annotator" | "reviewer" | "viewer";
+export type User = { id: string; email: string; full_name: string; is_active: boolean; is_superuser: boolean };
+export type Workspace = { id: string; name: string; slug: string; settings: Record<string, unknown>; is_active: boolean; created_at: string };
+export type Project = { id: string; workspace_id: string; name: string; description: string; instructions: string; annotation_schema: Record<string, unknown>; quality_threshold: number; is_active: boolean; created_at: string };
+export type Dataset = { id: string; project_id: string; name: string; description: string; version: number; metadata_json: Record<string, unknown>; created_at: string };
+export type Document = { id: string; dataset_id: string; external_id?: string; filename: string; content_type: string; size_bytes: number; status: string; page_count: number; language: string; confidence?: number; metadata_json: Record<string, unknown>; error_message?: string; created_at: string; extracted_text?: string };
+export type Job = { id: string; document_id: string; kind: string; status: string; attempts: number; progress: number; result: Record<string, unknown>; error_message?: string; created_at: string };
+export type Metrics = { projects: number; datasets: number; documents: number; ready_documents: number; queued_jobs: number; open_assignments: number; submitted_annotations: number; approval_rate: number };
+export type Assignment = { id: string; document_id: string; assignee_id: string; status: string; priority: number; due_at?: string; created_at: string };
