@@ -20,12 +20,12 @@ dependencies = [
   "python-multipart>=0.0.20,<1.0",
   "boto3>=1.35,<2.0",
   "celery[redis]>=5.6,<6.0",
-  "redis>=5.2,<6.0",
+  "redis>=5.2,<9.0",
   "pymupdf>=1.25,<2.0",
-  "pypdf>=5.1,<6.0",
-  "pillow>=11.0,<12.0",
+  "pypdf>=5.1,<7.0",
+  "pillow>=11.0,<13.0",
   "pytesseract>=0.3.13,<1.0",
-  "structlog>=24.4,<26.0",
+  "structlog>=24.4,<27.0",
   "prometheus-client>=0.21,<1.0",
   "httpx>=0.28,<1.0",
   "email-validator>=2.2,<3.0"
@@ -33,11 +33,11 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-  "pytest>=8.3,<9.0",
-  "pytest-cov>=6.0,<7.0",
-  "pytest-asyncio>=0.25,<1.0",
+  "pytest>=8.3,<10.0",
+  "pytest-cov>=6.0,<8.0",
+  "pytest-asyncio>=0.25,<2.0",
   "ruff>=0.9,<1.0",
-  "mypy>=1.14,<2.0",
+  "mypy>=1.14,<3.0",
   "boto3-stubs[s3]>=1.35,<2.0"
 ]
 
